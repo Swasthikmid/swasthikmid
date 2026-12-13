@@ -1,5 +1,8 @@
 ## Hi there 👋
+ My name is Swasthik and I like coding.
 
+ I barely know HTML
+ I also only know basic-ish Scratch
 <!--
 **Swasthikmid/swasthikmid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
